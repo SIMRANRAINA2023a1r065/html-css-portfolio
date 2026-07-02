@@ -1,0 +1,116 @@
+/* =========================================
+   GENERAL STYLING
+========================================= */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fb;
+    color: #333333;
+    margin: 40px 120px;
+}
+
+/* =========================================
+   MAIN HEADING
+========================================= */
+
+h1{
+    font-size: 48px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+h2{
+    font-size: 30px;
+    color: #0B4F8A;
+    border-bottom: 3px solid #0B4F8A;
+    padding-bottom: 8px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   PROJECT HEADINGS
+========================================= */
+
+h3{
+    font-size: 24px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   PARAGRAPHS
+========================================= */
+
+p{
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   LINKS
+========================================= */
+
+a{
+    color: #0B4F8A;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+a:hover{
+    color: #ff6600;
+}
+
+/* =========================================
+   NAVIGATION LINKS
+========================================= */
+
+center p a{
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+/* =========================================
+   LISTS
+========================================= */
+
+ul{
+    line-height: 2;
+}
+
+li{
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   HORIZONTAL LINE
+========================================= */
+
+hr{
+    border: none;
+    height: 1px;
+    background-color: #cfcfcf;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+/* =========================================
+   CENTER CONTENT
+========================================= */
+
+center{
+    padding: 10px;
+}
+
+/* =========================================
+   STRONG TAG
+========================================= */
+
+strong{
+    color: #0B4F8A;
+}
